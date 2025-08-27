@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: heroFont;
+    src: url(/src//assets//fonts/Satoshi-Regular.woff);
+}
